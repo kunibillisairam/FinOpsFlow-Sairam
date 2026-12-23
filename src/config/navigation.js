@@ -1,0 +1,80 @@
+import {
+  LayoutDashboard,
+  BarChart3,
+  Coins,
+  TableProperties,
+  AlertTriangle,
+  PieChart,
+  FileText,
+  Settings,
+} from 'lucide-react';
+
+export const PRIMARY_NAV_ITEMS = [
+  {
+    id: 'overview',
+    label: 'Overview',
+    pageTitle: 'Executive Overview',
+    breadcrumb: ['FinOpsFlow', 'Overview'],
+    searchPlaceholder: 'Search services, accounts...',
+    icon: LayoutDashboard,
+  },
+  {
+    id: 'cloud-cost-analysis',
+    label: 'Cloud Cost Analysis',
+    pageTitle: 'Cloud Cost Analysis',
+    breadcrumb: ['FinOpsFlow', 'Cloud Cost Analysis'],
+    searchPlaceholder: 'Search billing records...',
+    icon: BarChart3,
+  },
+  {
+    id: 'unit-economics',
+    label: 'Unit Economics',
+    pageTitle: 'Unit Economics',
+    breadcrumb: ['FinOpsFlow', 'Unit Economics'],
+    searchPlaceholder: 'Search business units, metrics...',
+    icon: Coins,
+  },
+  {
+    id: 'focus-explorer',
+    label: 'FOCUS Explorer',
+    pageTitle: 'FOCUS Explorer',
+    breadcrumb: ['FinOpsFlow', 'FOCUS Explorer'],
+    searchPlaceholder: 'Search ResourceId, ServiceName...',
+    icon: TableProperties,
+  },
+  {
+    id: 'anomaly-detection',
+    label: 'Anomaly Detection',
+    pageTitle: 'Anomaly Detection',
+    breadcrumb: ['FinOpsFlow', 'Anomaly Detection'],
+    searchPlaceholder: 'Search anomalies, resources...',
+    icon: AlertTriangle,
+    showAnomalyBadge: true,
+  },
+  {
+    id: 'cost-allocation',
+    label: 'Cost Allocation',
+    pageTitle: 'Cost Allocation',
+    breadcrumb: ['FinOpsFlow', 'Cost Allocation'],
+    searchPlaceholder: 'Search teams, allocation rules...',
+    icon: PieChart,
+  },
+  {
+    id: 'reports',
+    label: 'Reports',
+    pageTitle: 'Reports',
+    breadcrumb: ['FinOpsFlow', 'Reports'],
+    searchPlaceholder: 'Search generated reports...',
+    icon: FileText,
+  },
+  {
+    id: 'settings',
+    label: 'Settings',
+    pageTitle: 'Settings',
+    breadcrumb: ['FinOpsFlow', 'Settings'],
+    searchPlaceholder: 'Search settings...',
+    icon: Settings,
+  },
+];
+
+export const ALL_NAV_ITEMS = PRIMARY_NAV_ITEMS;
